@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deltasleuth"
+version = "0.1.0"
+description = "Find backdoors hidden in LLM weights by auditing the difference from the base model"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "safetensors>=0.4"]
+
+[project.optional-dependencies]
+behavior = ["transformers>=4.44", "tokenizers>=0.19"]
+dev = ["pytest"]
+
+[project.scripts]
+deltasleuth = "deltasleuth.cli:main"
+
+[tool.setuptools]
+packages = ["deltasleuth"]
