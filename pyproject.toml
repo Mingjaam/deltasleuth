@@ -9,7 +9,7 @@ description = "Find backdoors hidden in LLM weights by auditing the difference f
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-dependencies = ["torch>=2.1", "safetensors>=0.4"]
+dependencies = ["torch>=2.1", "safetensors>=0.4", "numpy"]
 
 [project.optional-dependencies]
 behavior = ["transformers>=4.44", "tokenizers>=0.19"]
